@@ -1,3 +1,21 @@
 [gd_scene format=3 uid="uid://q6qy7ufmwhbx"]
 
+[ext_resource type="Texture2D" uid="uid://byq8bc18vplbw" path="res://icon.svg" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://cqdods1nweok" path="res://player.gd" id="1_onrkg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_onrkg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_4flbx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="Player" type="CharacterBody2D" unique_id=848952820]
+script = ExtResource("1_onrkg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1206507213]
+sprite_frames = SubResource("SpriteFrames_onrkg")
